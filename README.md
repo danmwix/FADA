@@ -59,11 +59,9 @@ These large files are excluded from Git. Do not add patient scans or checkpoints
 
 ## Clone the project
 
-Replace `<YOUR-USERNAME>` with the GitHub account that hosts the repository:
-
 ```bash
-git clone https://github.com/<YOUR-USERNAME>/fada-project.git
-cd fada-project
+git clone https://github.com/danmwix/FADA.git
+cd FADA
 ```
 
 ## Configure and run the backend
