@@ -1,0 +1,5 @@
+Setup instructions are maintained in README.md.
+
+Follow the "Clone the project", "Configure and run the backend", and
+"Configure and run the frontend" sections. Keep backend/.env local and never
+publish API keys, database passwords, patient scans, or model checkpoints.

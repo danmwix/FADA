@@ -1,0 +1,39 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+**/.venv/
+**/venv/
+/venv.txt
+*.sqlite3
+
+# JavaScript
+node_modules/
+**/node_modules/
+dist/
+build/
+
+# User data and generated files
+backend/media/
+backend/staticfiles/
+*.log
+
+# Large/private ML checkpoints
+*.pt
+*.pth
+*.onnx
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
